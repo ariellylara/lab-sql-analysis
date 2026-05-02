@@ -1,70 +1,104 @@
-\# Análise de Exames Laboratoriais com SQL
+\# Laboratory Data Analysis with SQL
 
 
 
-\## Contexto
+\## Objective
 
-Este projeto simula a operação de um laboratório clínico, com foco na análise de desempenho dos exames e comparação entre unidades laboratoriais.
-
-
-
-\## Objetivo
-
-Avaliar:
-
-\- Tempo médio de liberação de exames
-
-\- Diferença de performance entre unidades
-
-\- Volume de exames realizados
+Analyze laboratory exam data to evaluate operational efficiency, focusing on turnaround time and workload distribution across units.
 
 
 
-\## Estrutura de Dados
-
-\- patients: informações dos pacientes
-
-\- exams: registros dos exames
-
-\- labs: unidades laboratoriais
+\---
 
 
 
-\## Análises Realizadas
+\## Business Context
+
+Clinical laboratories often face delays in delivering exam results, which can impact patient care and medical decision-making.
+
+This project simulates a laboratory environment to explore how data analysis can identify inefficiencies and support process optimization.
 
 
 
-\### 1. Tempo médio por unidade
-
-A análise identificou que a Unidade Norte apresentou maior tempo médio de liberação de exames em comparação à Unidade Centro, sugerindo possível ineficiência operacional ou maior complexidade nos processos.
+\---
 
 
 
-\### 2. Tempo médio por tipo de exame
+\## Approach
 
-Foi possível identificar diferenças no tempo de processamento entre os tipos de exame, indicando possíveis gargalos operacionais.
+A relational database was created using PostgreSQL, including patients, exams, and laboratory units.
 
-
-
-\## Principais Insights
-
-\- Diferença de desempenho entre unidades laboratoriais
-
-\- Variação no tempo de processamento entre exames
-
-\- Possível impacto operacional no tempo de liberação
+SQL queries were used to extract insights related to performance, volume, and delays.
 
 
 
-\## Limitações
-
-Os dados utilizados são simulados. Em um cenário real, seria necessário um volume maior para validação estatística dos resultados.
+\---
 
 
 
-\## Tecnologias utilizadas
+\## Key Insights
+
+\- Average turnaround time varies by exam type
+
+\- Some laboratory units perform faster than others
+
+\- High exam volume per patient may indicate potential bottlenecks
+
+\- Delayed exams can be identified and quantified for further investigation
+
+
+
+\---
+
+
+
+\## Technologies
 
 \- PostgreSQL
 
 \- SQL
+
+
+
+\---
+
+
+
+\## Project Structure
+
+
+
+\---
+
+
+
+\## Example Analysis
+
+\- Join between patients and exams to track exam history
+
+\- Average turnaround time calculation (`result\_date - order\_date`)
+
+\- Identification of delayed exams
+
+\- Aggregation of exam volume per patient and per laboratory unit
+
+
+
+\---
+
+
+
+\## Future Improvements
+
+\- Integration with Python for advanced analysis
+
+\- Data visualization (Power BI or Matplotlib)
+
+\- Real-world dataset application
+
+\- Performance optimization with indexes
+
+
+
+
 
